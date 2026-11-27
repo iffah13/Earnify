@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/report_details.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/model/User.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/ApplicationServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/my_applications.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/util/DBConnection.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/my_reports.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/index.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/student_dashboard.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/login.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/recruiter_dashboard.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/model/Report.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/AdminServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/job_list.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/ApplicationDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/JobServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/student_profile.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/recruiter_job_management.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/admin_jobs.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/job_details.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/StudentDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/recruiter_post_job.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/model/Application.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/META-INF/context.xml</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/recruiter_profile.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/recruiter_applications.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/ReportDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/model/Job.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/RecruiterDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/RecruiterServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/style.css</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/report_submission.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/UserDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/StudentServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/admin_dashboard.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/AuthServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/controller/UserServlet.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/src/java/com/earnify/dao/JobDAO.java</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/admin_report_view.jsp</file>
+            <file>file:/C:/%5Bs74435%5D/Earnify/Earnify/web/header.jsp</file>
+        </group>
+    </open-files>
+</project-private>
